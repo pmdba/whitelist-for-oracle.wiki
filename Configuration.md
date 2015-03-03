@@ -1,0 +1,1 @@
+Configuration parameters are contained in the wl_config table.
